@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">   
+    <title>National Medical & Health Sciences Olympiad</title>
+</head>
+<body>
+   <header>
+    <nav>
+    <a href="#" class="logo"><span>NMH</span>SO</a>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#olympiads">Olympiads</a></li>
+            <li><a href="#participation">Participation</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#contact">Contact us</a></li>
+        </ul>
+        <button id="loginBtn" onclick="scrollToLogin()">Login</button>
+    </nav>
+   </header> 
+   <!--Home page  -->
+   <main>
+   </section>
+    <section  class="home">
+
+            <div class="container">
+                <h1>National Medical & Health Sciences Olympiad</h1>
+                <p>Nigeria's premier national platform for discovering and nurturing future medical and health science leaders.</p>
+                <button>Register for Olympiad</button>
+                <button>View Competitions</button>
+                <button>Partner with Us</button>
+            </div>
+        </section>
+        <section>
+         <div class="icons">
+         <li>National Reach</li>
+         <li>Global Exposure</li>
+         <li>SDG 3&4 Alignment</li>
+         <li>Government-Endorsed</li>
+         </div>
+        </section>
+     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+     <!-- ABOUT SECTION -->
+        <section id="About">
+        <div class="About">
+        <h2>About NMHSO</h2>
+        <p class="about-intro">
+            The National Medical & Health Sciences Olympiad (NMHSO) is a Federal 
+            Ministry of Education–approved initiative designed to identify, nurture 
+            and showcase exceptional talents in medical and health sciences among Nigerian students.
+        </p>
+        <div id="moreContent" class="about-more">
+            <h3>Vision</h3>
+            <p>
+                To build a nationally coordinated pipeline of future medical professionals,
+                researchers and health innovators.
+            </p>
+            <h3>Mission</h3>
+            <p>
+                To promote excellence, innovation and global competitiveness in medical 
+                and health sciences education through structured competitions and 
+                international exposure.
+            </p>
+            <h3>Legal & Policy Basis</h3>
+            <ul>
+                <li>Approval of the Honourable Minister of Education</li>
+                <li>Alignment with National Education Policies</li>
+                <li>SDG 3 & 4 – Good Health and Quality Education</li>
+            </ul>
+        </div>
+        <button id="readMoreBtn" class="read-btn">Read More</button>
+    </div>
+</section>
+<section id="olympiads">
+    <div class="olympiads">
+        <h2 class="section-title">Olympiads & Competitions</h2>
+        <div class="cards" id="competitions-cards">
+        </div>
+    </div>
+</section>
+
+
+<div id="portals-container">
+</div>
+<!-- ===================== -->
+<!-- PARTICIPATION SECTION -->
+<!-- ===================== -->
+<section id="participation">
+    <div class="container">
+        <h2 class="section-title">Participation</h2>
+
+        <div class="participation-content">
+
+            <div class="participation-card">
+                <h3>Who Can Participate</h3>
+                <ul>
+                    <li>Students</li>
+                    <li>Schools</li>
+                    <li>Teachers</li>
+                </ul>
+            </div>
+
+            <div class="participation-card">
+                <h3>How to Participate</h3>
+                <ul>
+                    <li>Step 1: Create an Account</li>
+                    <li>Step 2: Register for Olympiad</li>
+                    <li>Step 3: Participate in School Level</li>
+                    <li>Step 4: State Level → Zonal Level → National Finals</li>
+                    <li>Step 5: International Participation</li>
+                </ul>
+            </div>
+
+            <div class="participation-card">
+                <h3>International Participation</h3>
+                <p>Information on global SDG hackathons and Olympiads for top performers.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================== -->
+<!-- NATIONAL BIOLOGY OLYMPIAD -->
+<!-- ===================== -->
+<section id="nbo" class="portal">
+    <div class="container">
+        <h2>National Biology Olympiad (NBO)</h2>
+
+        <div class="portal-grid">
+
+            <div class="portal-box">
+                <h3>Competition Categories</h3>
+                <ul>
+                    <li>Biomedical Sciences</li>
+                    <li>Allied Health Sciences</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Stages</h3>
+                <ul>
+                    <li>School Level</li>
+                    <li>State Level</li>
+                    <li>Zonal Level</li>
+                    <li>National Finals</li>
+                    <li>International Participation</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Eligibility</h3>
+                <ul>
+                    <li>Senior Secondary School Students</li>
+                    <li>Public and Private Schools</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Awards & Recognition</h3>
+                <ul>
+                    <li>Medals</li>
+                    <li>Certificates</li>
+                    <li>Special Prizes</li>
+                    <li>International Representation Opportunities</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <button class="register-btn">Register for NBO</button>
+    </div>
+</section>
+
+<!-- ===================== -->
+<!-- JUNIOR SCIENCE OLYMPIAD -->
+<!-- ===================== -->
+<section id="jso" class="portal">
+    <div class="container">
+        <h2>Junior Science Olympiad (JSO)</h2>
+
+        <div class="portal-grid">
+
+            <div class="portal-box">
+                <h3>Competition Categories</h3>
+                <ul>
+                    <li>Basic Science & Technology</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Stages</h3>
+                <ul>
+                    <li>School Level</li>
+                    <li>State Level</li>
+                    <li>Zonal Level</li>
+                    <li>National Finals</li>
+                    <li>International Participation</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Eligibility</h3>
+                <ul>
+                    <li>Junior Secondary School Students</li>
+                    <li>Public and Private Schools</li>
+                </ul>
+            </div>
+
+            <div class="portal-box">
+                <h3>Awards & Recognition</h3>
+                <ul>
+                    <li>Medals</li>
+                    <li>Certificates</li>
+                    <li>Special Prizes</li>
+                    <li>International Representation Opportunities</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <button class="register-btn">Register for JSO</button>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- RESOURCES SECTION -->
+<!-- ===================== -->
+<section id="resources">
+    <div class="container">
+        <h2 class="section-title">Resources</h2>
+
+        <div class="resources-grid">
+
+            <div class="resource-card">
+                <h3>Syllabi</h3>
+                <p>Access the syllabus for all Olympiads to guide your preparation.</p>
+                <a href="#" class="resource-btn">View / Download</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Past Questions</h3>
+                <p>Practice with past Olympiad questions to improve your performance.</p>
+                <a href="#" class="resource-btn">View / Download</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Guidelines</h3>
+                <p>Official rules and instructions for participating in Olympiads.</p>
+                <a href="#" class="resource-btn">View / Download</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>Teacher Manuals</h3>
+                <p>Manuals for teachers to support students’ preparation and guidance.</p>
+                <a href="#" class="resource-btn">View / Download</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- NEWS & MEDIA SECTION -->
+<!-- ===================== -->
+<section id="news">
+    <div class="container">
+        <h2 class="section-title">News & Media</h2>
+
+        <div class="news-grid">
+
+            <div class="news-card">
+                <h3>Announcements</h3>
+                <p>Latest updates about upcoming Olympiads, deadlines, and events.</p>
+                <a href="#" class="news-btn">View Announcements</a>
+            </div>
+
+            <div class="news-card">
+                <h3>Press Releases</h3>
+                <p>Official press releases from the Federal Ministry of Education and NMHSO.</p>
+                <a href="#" class="news-btn">Read Press Releases</a>
+            </div>
+
+            <div class="news-card">
+                <h3>Photo Gallery</h3>
+                <p>Photos from past competitions, award ceremonies, and workshops.</p>
+                <a href="#" class="news-btn">View Photos</a>
+            </div>
+
+            <div class="news-card">
+                <h3>Video Highlights</h3>
+                <p>Watch videos covering competitions, interviews, and highlights.</p>
+                <a href="#" class="news-btn">Watch Videos</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- PARTNERS & SPONSORS -->
+<!-- ===================== -->
+<section id="partners">
+    <div class="container">
+
+        <h2 class="section-title">Partners & Sponsors</h2>
+
+        <!-- Why Partner Section -->
+        <div class="why-partner">
+
+            <div class="partner-benefit">
+                <h3>National Visibility</h3>
+                <p>Gain nationwide recognition through association with a Federal Ministry of Education initiative.</p>
+            </div>
+
+            <div class="partner-benefit">
+                <h3>Youth Impact</h3>
+                <p>Support the development of future medical professionals, researchers, and innovators.</p>
+            </div>
+
+            <div class="partner-benefit">
+                <h3>CSR Alignment</h3>
+                <p>Align your corporate social responsibility goals with education, health, and SDG priorities.</p>
+            </div>
+
+        </div>
+
+        <!-- Current Partners -->
+        <h3 class="sub-title">Current Partners</h3>
+
+        <div class="partners-grid">
+
+            <div class="partner-card">
+                <img src="assets/image-daniel.jpg" alt="Partner Logo" style="border-radius: 40px;">
+                <p>daniel johnson – Supporting national STEM education initiatives.</p>
+            </div>
+
+            <div class="partner-card">
+                <img src="assets/image-jeanette.jpg" alt="Partner Logo" style="border-radius: 40px;">
+                <p>jeanette doe – Sponsor of innovation and youth development programs.</p>
+            </div>
+
+            <div class="partner-card">
+                <img src="assets\image-kira.jpg" alt="Partner Logo" style="border-radius: 40px;">
+                <p>kira smith – Strategic collaborator in health science competitions.</p>
+            </div>
+        </div>
+        <div class="partner-cta">
+            <a href="#contact" class="partner-btn">Become a Partner</a>
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- CONTACT US SECTION -->
+<!-- ===================== -->
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-wrapper">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h3>Secretariat Address</h3>
+                <p>
+                    National Medical & Health Sciences Olympiad (NMHSO)<br>
+                    STEMM Branch, Federal Ministry of Education<br>
+                    Abuja, Nigeria
+                </p>
+
+                <h3>Email</h3>
+                <p>mohamedhafsa2009@gmail.com</p>
+
+                <h3>Phone Numbers</h3>
+                <p>+234 901 366 9119</p>
+                <p>+234 900 000 0000</p>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <form action="https://formspree.io/f/xjgazzab" method="POST">
+                    
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-btn">
+                        Send Message
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- USER PORTALS SECTION -->
+<!-- ===================== -->
+<section id="portals">
+    <div class="container">
+        <h2 class="section-title">User Portals</h2>
+
+        <div class="portal-grid">
+
+            <!-- Student Portal -->
+            <div class="portal-card">
+                <h3>Student Portal</h3>
+                <ul>
+                    <li>Registration</li>
+                    <li>Profile Management</li>
+                    <li>Exam Access</li>
+                    <li>Results Viewing</li>
+                </ul>
+                <a href="#" class="portal-btn">Student Login</a>
+            </div>
+
+            <!-- School Portal -->
+            <div class="portal-card">
+                <h3>School Portal</h3>
+                <ul>
+                    <li>School Registration</li>
+                    <li>Student Nomination</li>
+                    <li>Communication Dashboard</li>
+                </ul>
+                <a href="#" class="portal-btn">School Login</a>
+            </div>
+
+            <!-- Admin Portal -->
+            <div class="portal-card">
+                <h3>Admin Portal</h3>
+                <ul>
+                    <li>Competition Management</li>
+                    <li>Content Management</li>
+                    <li>Analytics Dashboard</li>
+                </ul>
+                <a href="#" class="portal-btn">Admin Login</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- TECHNICAL REQUIREMENTS -->
+<!-- ===================== -->
+<section id="technical">
+    <div class="container">
+        <h2 class="section-title">Technical & Functional Requirements</h2>
+
+        <ul class="styled-list">
+            <li>Responsive Design (Mobile-First)</li>
+            <li>Secure Login System</li>
+            <li>Role-Based Access Control</li>
+            <li>Payment Integration</li>
+            <li>Content Management System (CMS)</li>
+            <li>Scalable Architecture for Future Olympiads</li>
+        </ul>
+
+        <h2 class="section-title">Content Governance</h2>
+        <ul class="styled-list">
+            <li>Managed by STEMM Branch</li>
+            <li>Approved Updates Only</li>
+            <li>Data Protection Compliance</li>
+        </ul>
+
+        <h2 class="section-title">Developer Deliverables</h2>
+        <ul class="styled-list">
+            <li>Fully Functional Website</li>
+            <li>Admin Dashboard</li>
+            <li>User Portals</li>
+            <li>Training Manual</li>
+            <li>Maintenance Support</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===================== -->
+<!-- LOGIN SECTION -->
+<!-- ===================== -->
+<section id="login-section" class="login-section">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <h2>Login</h2>
+                <p>Sign in to your account</p>
+            </div>
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" name="remember" id="remember">
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+            <div class="login-footer">
+                Don't have an account? <a href="#">Sign up here</a>
+            </div>
+        </div>
+        <div class="login-info">
+            <h3>Why Login?</h3>
+            <p>Access your personalized dashboard and manage your participation in NMHSO competitions.</p>
+            <ul class="features">
+                <li>✓ Track your competition progress</li>
+                <li>✓ Download certificates and resources</li>
+                <li>✓ Manage team information</li>
+                <li>✓ Access past results and scores</li>
+                <li>✓ Receive notifications and updates</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- ===================== -->
+<!-- FOOTER SECTION -->
+<!-- ===================== -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>About NMHSO</h3>
+            <p>The National Medical & Health Sciences Olympiad is a Federal Ministry of Education-approved initiative dedicated to discovering and nurturing exceptional talents in medical and health sciences.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#About">About</a></li>
+                <li><a href="#olympiads">Olympiads</a></li>
+                <li><a href="#participation">Participation</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#partners">Partners</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>Email: <a href="mailto:mohamedhafsa2009@gmail.com">mohamedhafsa2009@gmail.com</a></p>
+            <p>Phone: +234 901 366 9119</p>
+            <p>Location: Abuja, Nigeria</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+                <a href="https://wa.me/2349013669119" target="_blank" class="social-icon" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://twitter.com/hafsa_moha72823" target="_blank" class="social-icon" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://instagram.com/mohammed753805" target="_blank" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/hafsa-mohamed-98aa76351" target="_blank" class="social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 National Medical & Health Sciences Olympiad (NMHSO). All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+</footer>
+        </main>
+</body>
+</html>
